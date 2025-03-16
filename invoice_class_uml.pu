@@ -1,0 +1,9 @@
+@startuml
+object Invoice {
+    + invoice_id : String
+    + customer_id : String
+    - item_dictionary: Dict{String:Float}
+    + add_item()
+    + print_invoice()
+}
+@enduml
